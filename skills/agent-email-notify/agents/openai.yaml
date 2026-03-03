@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Email Notify"
+  short_description: "Reusable SMTP email skill for final responses"
+  default_prompt: "Use the reusable agent-email-notify skill when prompt rules or user instructions require sending a final response by email through SMTP."
