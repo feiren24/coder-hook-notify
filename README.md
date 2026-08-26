@@ -1,3 +1,5 @@
+
+
 # Agent Email Notify
 
 `agent-email-notify` 是一个可复用的 SMTP 邮件通知 Skill，用于在 AI Agent（如 Claude Code、OpenAI Codex 等）完成最终回复后，自动通过邮件发送该回复内容。
@@ -70,7 +72,7 @@ rsync -a /path/to/coder-hook-notify/skills/agent-email-notify/ ~/.codex/skills/a
 | 变量名 | 说明 | 默认值 |
 |---|---|---|
 | `AGENT_NOTIFY_SUBJECT_PREFIX` | 邮件主题前缀 | — |
-| `AGENT_NOTIFY_MAX_BODY_CHARS` | 邮件正文最大字符数 | 无限制 |
+| `AGENT_NOTIFY_MAX_BODY_CHARS` | 邮件正文最大字符数 | `12000` |
 | `AGENT_NOTIFY_STATE_DIR` | 去重状态存储目录 | 默认临时目录 |
 | `AGENT_NOTIFY_DEBUG` | 开启调试日志 | `0` |
 | `AGENT_NOTIFY_STRICT` | 严格模式（发送失败则阻断回复） | `0` |
